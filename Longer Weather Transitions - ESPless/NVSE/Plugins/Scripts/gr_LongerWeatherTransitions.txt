@@ -1,0 +1,2 @@
+SetNumericGameSetting fWeatherTransMax 5
+SetNumericGameSetting fWeatherTransAccel 16
