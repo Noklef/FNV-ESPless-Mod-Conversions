@@ -1,0 +1,55 @@
+; Tracer models
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "FalloutNV.esm" "00426d") ; 556mmRifleBulletProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "FalloutNV.esm" "02cd5f") ; 10mmBulletProjectile
+SetModelPath "projectiles\5_56projectile.NIF" MinigunTracerProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "FalloutNV.esm" "03bf0a") ; 10mmBulletAutoProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "FalloutNV.esm" "03bf0c") ; 44MagnumPistolBulletProjectile
+SetModelPath "projectiles\autotracer.nif" Stranger44MagnumBulletProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "FalloutNV.esm" "08f20a") ; 308BulletProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "FalloutNV.esm" "08f20b") ; 22LRRifleProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "FalloutNV.esm" "08f20c") ; 357CalPistolBulletProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "FalloutNV.esm" "08f20e") ; 22LRPistolProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "FalloutNV.esm" "08f20f") ; 9mmBulletProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "FalloutNV.esm" "08f211") ; 357CalRifleBulletProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "FalloutNV.esm" "107811") ; 50MGRifleBulletProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "FalloutNV.esm" "12114b") ; 4570GovtPistolBulletProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "FalloutNV.esm" "12114c") ; 44MagnumRifleBulletProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "FalloutNV.esm" "12114d") ; 4570GovtRifleBulletProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "FalloutNV.esm" "12114f") ; 556mmPistolBulletProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "FalloutNV.esm" "152c62") ; 127mmPistolBulletProjectile
+SetModelPath "projectiles\autotracer.nif" AutoTracerProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "Fallout3.esm" "021404") ; 32CalRifleBulletProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "Fallout3.esm" "05ea88") ; 32CalPistolBulletProjectile
+SetModelPath "projectiles\autotracer.nif" (GetFormFromMod "Fallout3.esm" "05ea89") ; 10mmBulletSilencedProjectile
+SetModelPath "projectiles\autotracer.nif" SniperRifleBulletProjectile
+SetModelPath "projectiles\autotracer.nif" DLC01556mmBulletSilencedProjectile
+; Tracer chance
+SetProjectileTraitNumeric (GetFormFromMod "FalloutNV.esm" "00426d") 4 1 ; 556mmRifleBulletProjectile
+SetProjectileTraitNumeric (GetFormFromMod "FalloutNV.esm" "02cd5f") 4 1 ; 10mmBulletProjectile
+SetProjectileTraitNumeric MinigunTracerProjectile 4 1
+SetProjectileTraitNumeric (GetFormFromMod "FalloutNV.esm" "03bf0a") 4 1 ; 10mmBulletAutoProjectile
+SetProjectileTraitNumeric (GetFormFromMod "FalloutNV.esm" "03bf0c") 4 1 ; 44MagnumPistolBulletProjectile
+SetProjectileTraitNumeric Stranger44MagnumBulletProjectile 4 1
+SetProjectileTraitNumeric (GetFormFromMod "FalloutNV.esm" "08f20a") 4 1 ; 308BulletProjectile
+SetProjectileTraitNumeric (GetFormFromMod "FalloutNV.esm" "08f20b") 4 1 ; 22LRRifleProjectile
+SetProjectileTraitNumeric (GetFormFromMod "FalloutNV.esm" "08f20c") 4 1 ; 357CalPistolBulletProjectile
+SetProjectileTraitNumeric (GetFormFromMod "FalloutNV.esm" "08f20e") 4 1 ; 22LRPistolProjectile
+SetProjectileTraitNumeric (GetFormFromMod "FalloutNV.esm" "08f20f") 4 1 ; 9mmBulletProjectile
+SetProjectileTraitNumeric (GetFormFromMod "FalloutNV.esm" "08f211") 4 1 ; 357CalRifleBulletProjectile
+SetProjectileTraitNumeric (GetFormFromMod "FalloutNV.esm" "107811") 4 1 ; 50MGRifleBulletProjectile
+SetProjectileTraitNumeric (GetFormFromMod "FalloutNV.esm" "12114b") 4 1 ; 4570GovtPistolBulletProjectile
+SetProjectileTraitNumeric (GetFormFromMod "FalloutNV.esm" "12114c") 4 1 ; 44MagnumRifleBulletProjectile
+SetProjectileTraitNumeric (GetFormFromMod "FalloutNV.esm" "12114d") 4 1 ; 4570GovtRifleBulletProjectile
+SetProjectileTraitNumeric (GetFormFromMod "FalloutNV.esm" "12114f") 4 1 ; 556mmPistolBulletProjectile
+SetProjectileTraitNumeric (GetFormFromMod "FalloutNV.esm" "152c62") 4 1 ; 127mmPistolBulletProjectile
+SetProjectileTraitNumeric AutoTracerProjectile 4 1
+; Passes through small transparent objects
+SetProjectileFlag (GetFormFromMod "Fallout3.esm" "05ea89") 9 1 ; 10mmBulletSilencedProjectile
+; Muzzle flash radius and impact effect direction
+SetLightTraitNumeric MuzzleFlashOrange352 0 1024
+SetImpactDataTraitNumeric BallisticStoneImpact 1 0
+SetImpactDataTraitNumeric BallisticWoodImpact 1 0
+SetImpactDataTraitNumeric BallisticOrganicImpact 1 2
+SetImpactDataTraitNumeric BallisticMetalImpact 1 0
+SetImpactDataTraitNumeric BalisticDirtImpact 1 0
+SetImpactDataTraitNumeric BallisticMetalHollowImpact 1 0
