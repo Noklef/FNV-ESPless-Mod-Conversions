@@ -1,0 +1,2 @@
+EnableImprovedRecipeMenu
+ToggleCraftingMessages 0
