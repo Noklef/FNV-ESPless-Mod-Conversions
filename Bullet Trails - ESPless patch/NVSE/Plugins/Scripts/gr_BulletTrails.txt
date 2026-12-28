@@ -1,0 +1,114 @@
+; Same file name as the original script, which needs the ESP, so that this one replaces it.
+; Stewie Tweaks finds these projectiles by editor ID and spawns the trails.
+
+ref rTrail
+
+set rTrail to TempCloneForm BloatflyDart
+SetEditorID rTrail "MadBulletTrail0PROJECTILE"
+SetModelPath "Mad\BulletTrails\BulletTrail0PROJECTILE.nif" rTrail
+SetProjectileFlag rTrail 9 0
+SetProjectileTraitNumeric rTrail 0 4 ; beam
+SetProjectileTraitNumeric rTrail 1 0 ; gravity
+SetProjectileTraitNumeric rTrail 2 1000 ; speed
+SetProjectileTraitNumeric rTrail 3 10000 ; range
+SetProjectileTraitNumeric rTrail 8 2 ; fade time
+SetProjectileTraitNumeric rTrail 13 1 ; bounce
+
+set rTrail to TempCloneForm BloatflyDart
+SetEditorID rTrail "MadBulletTrail1PROJECTILE"
+SetModelPath "Mad\BulletTrails\BulletTrail1PROJECTILE.nif" rTrail
+SetProjectileFlag rTrail 9 0
+SetProjectileTraitNumeric rTrail 0 4 ; beam
+SetProjectileTraitNumeric rTrail 1 0 ; gravity
+SetProjectileTraitNumeric rTrail 2 1000 ; speed
+SetProjectileTraitNumeric rTrail 3 10000 ; range
+SetProjectileTraitNumeric rTrail 8 2 ; fade time
+SetProjectileTraitNumeric rTrail 13 1 ; bounce
+
+set rTrail to TempCloneForm BloatflyDart
+SetEditorID rTrail "MadBulletTrail2PROJECTILE"
+SetModelPath "Mad\BulletTrails\BulletTrail2PROJECTILE.nif" rTrail
+SetProjectileFlag rTrail 9 0
+SetProjectileTraitNumeric rTrail 0 4 ; beam
+SetProjectileTraitNumeric rTrail 1 0 ; gravity
+SetProjectileTraitNumeric rTrail 2 1000 ; speed
+SetProjectileTraitNumeric rTrail 3 10000 ; range
+SetProjectileTraitNumeric rTrail 8 2 ; fade time
+SetProjectileTraitNumeric rTrail 13 1 ; bounce
+
+set rTrail to TempCloneForm BloatflyDart
+SetEditorID rTrail "MadBulletTrail3PROJECTILE"
+SetModelPath "Mad\BulletTrails\BulletTrail3PROJECTILE.nif" rTrail
+SetProjectileFlag rTrail 9 0
+SetProjectileTraitNumeric rTrail 0 4 ; beam
+SetProjectileTraitNumeric rTrail 1 0 ; gravity
+SetProjectileTraitNumeric rTrail 2 1000 ; speed
+SetProjectileTraitNumeric rTrail 3 10000 ; range
+SetProjectileTraitNumeric rTrail 8 2 ; fade time
+SetProjectileTraitNumeric rTrail 13 1 ; bounce
+
+set rTrail to TempCloneForm BloatflyDart
+SetEditorID rTrail "MadBulletTrail4PROJECTILE"
+SetModelPath "Mad\BulletTrails\BulletTrail4PROJECTILE.nif" rTrail
+SetProjectileFlag rTrail 9 0
+SetProjectileTraitNumeric rTrail 0 4 ; beam
+SetProjectileTraitNumeric rTrail 1 0 ; gravity
+SetProjectileTraitNumeric rTrail 2 1000 ; speed
+SetProjectileTraitNumeric rTrail 3 10000 ; range
+SetProjectileTraitNumeric rTrail 8 2 ; fade time
+SetProjectileTraitNumeric rTrail 13 1 ; bounce
+
+set rTrail to TempCloneForm BloatflyDart
+SetEditorID rTrail "MadBulletTrail5PROJECTILE"
+SetModelPath "Mad\BulletTrails\BulletTrail5PROJECTILE.nif" rTrail
+SetProjectileFlag rTrail 9 0
+SetProjectileTraitNumeric rTrail 0 4 ; beam
+SetProjectileTraitNumeric rTrail 1 0 ; gravity
+SetProjectileTraitNumeric rTrail 2 1000 ; speed
+SetProjectileTraitNumeric rTrail 3 10000 ; range
+SetProjectileTraitNumeric rTrail 8 2 ; fade time
+SetProjectileTraitNumeric rTrail 13 1 ; bounce
+
+set rTrail to TempCloneForm BloatflyDart
+SetEditorID rTrail "MadBulletTrail6PROJECTILE"
+SetModelPath "Mad\BulletTrails\BulletTrail6PROJECTILE.nif" rTrail
+SetProjectileFlag rTrail 9 0
+SetProjectileTraitNumeric rTrail 0 4 ; beam
+SetProjectileTraitNumeric rTrail 1 0 ; gravity
+SetProjectileTraitNumeric rTrail 2 1000 ; speed
+SetProjectileTraitNumeric rTrail 3 10000 ; range
+SetProjectileTraitNumeric rTrail 8 2 ; fade time
+SetProjectileTraitNumeric rTrail 13 1 ; bounce
+
+set rTrail to TempCloneForm BloatflyDart
+SetEditorID rTrail "MadBulletTrail7PROJECTILE"
+SetModelPath "Mad\BulletTrails\BulletTrail7PROJECTILE.nif" rTrail
+SetProjectileFlag rTrail 9 0
+SetProjectileTraitNumeric rTrail 0 4 ; beam
+SetProjectileTraitNumeric rTrail 1 0 ; gravity
+SetProjectileTraitNumeric rTrail 2 1000 ; speed
+SetProjectileTraitNumeric rTrail 3 10000 ; range
+SetProjectileTraitNumeric rTrail 8 2 ; fade time
+SetProjectileTraitNumeric rTrail 13 1 ; bounce
+
+set rTrail to TempCloneForm BloatflyDart
+SetEditorID rTrail "MadBulletTrail8PROJECTILE"
+SetModelPath "Mad\BulletTrails\BulletTrail8PROJECTILE.nif" rTrail
+SetProjectileFlag rTrail 9 0
+SetProjectileTraitNumeric rTrail 0 4 ; beam
+SetProjectileTraitNumeric rTrail 1 0 ; gravity
+SetProjectileTraitNumeric rTrail 2 1000 ; speed
+SetProjectileTraitNumeric rTrail 3 10000 ; range
+SetProjectileTraitNumeric rTrail 8 2 ; fade time
+SetProjectileTraitNumeric rTrail 13 1 ; bounce
+
+set rTrail to TempCloneForm BloatflyDart
+SetEditorID rTrail "MadBulletTrail9PROJECTILE"
+SetModelPath "Mad\BulletTrails\BulletTrail9PROJECTILE.nif" rTrail
+SetProjectileFlag rTrail 9 0
+SetProjectileTraitNumeric rTrail 0 4 ; beam
+SetProjectileTraitNumeric rTrail 1 0 ; gravity
+SetProjectileTraitNumeric rTrail 2 1000 ; speed
+SetProjectileTraitNumeric rTrail 3 10000 ; range
+SetProjectileTraitNumeric rTrail 8 2 ; fade time
+SetProjectileTraitNumeric rTrail 13 1 ; bounce
