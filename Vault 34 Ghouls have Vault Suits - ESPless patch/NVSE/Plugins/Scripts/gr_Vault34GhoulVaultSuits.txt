@@ -1,0 +1,17 @@
+ToggleCreatureModel "vaultsuit34ghouloverseer.nif" 1 v34Overseer
+ToggleCreatureModel "ghoulreaver_variant1.nif" 0 v34Overseer
+
+ToggleCreatureModel "vaultsuit34feralghoul.nif" 1 v34Ghoul01
+ToggleCreatureModel "feralghoul.nif" 0 v34Ghoul01
+
+ToggleCreatureModel "vaultsuit34feralghoulvariant.nif" 1 v34Ghoul02
+ToggleCreatureModel "ghoulvariant.nif" 0 v34Ghoul02
+
+ToggleCreatureModel "vaultsuit34glowingonelabcoatFINAL.nif" 1 v34Tech
+ToggleCreatureModel "GlowingOne.NIF" 0 v34Tech
+
+ToggleCreatureModel "vaultsuit34glowingonelabcoatFINAL.nif" 1 v34TechDEAD
+ToggleCreatureModel "GlowingOne.NIF" 0 v34TechDEAD
+
+ToggleCreatureModel "vaultsuit34glowingonelabcoatFINAL.nif" 1 v34TechNoScript
+ToggleCreatureModel "GlowingOne.NIF" 0 v34TechNoScript

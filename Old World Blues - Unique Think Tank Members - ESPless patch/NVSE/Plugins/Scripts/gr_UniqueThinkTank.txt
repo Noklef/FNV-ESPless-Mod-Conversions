@@ -1,0 +1,27 @@
+ToggleCreatureModel "nvdlc03_brainbot_eyel_m_dala.nif" 1 NVDLC03DoctorDala01
+ToggleCreatureModel "NVDLC03_BrainBot_EyeL_M.NIF" 0 NVDLC03DoctorDala01
+ToggleCreatureModel "nvdlc03_brainbot_eyer_lg_dala.nif" 1 NVDLC03DoctorDala01
+ToggleCreatureModel "NVDLC03_BrainBot_EyeR_LG.NIF" 0 NVDLC03DoctorDala01
+ToggleCreatureModel "nvdlc03_brainbot_mouth_sm_dala.nif" 1 NVDLC03DoctorDala01
+ToggleCreatureModel "NVDLC03_BrainBot_Mouth_SM.NIF" 0 NVDLC03DoctorDala01
+
+ToggleCreatureModel "nvdlc03_brainbot_eyel_sm_klein.nif" 1 NVDLC03DoctorKlein01
+ToggleCreatureModel "NVDLC03_BrainBot_EyeL_SM.NIF" 0 NVDLC03DoctorKlein01
+ToggleCreatureModel "nvdlc03_brainbot_eyer_lg_klein.nif" 1 NVDLC03DoctorKlein01
+ToggleCreatureModel "NVDLC03_BrainBot_EyeR_LG.NIF" 0 NVDLC03DoctorKlein01
+ToggleCreatureModel "nvdlc03_brainbot_mouth_m_klein.nif" 1 NVDLC03DoctorKlein01
+ToggleCreatureModel "NVDLC03_BrainBot_Mouth_M.NIF" 0 NVDLC03DoctorKlein01
+
+ToggleCreatureModel "nvdlc03_brainbot_eyel_m_dr8.nif" 1 NVDLC03Doctor801
+ToggleCreatureModel "NVDLC03_BrainBot_EyeL_M.NIF" 0 NVDLC03Doctor801
+ToggleCreatureModel "nvdlc03_brainbot_eyer_sm_dr8.nif" 1 NVDLC03Doctor801
+ToggleCreatureModel "NVDLC03_BrainBot_EyeR_SM.NIF" 0 NVDLC03Doctor801
+ToggleCreatureModel "nvdlc03_brainbot_mouth_sm_dr8.nif" 1 NVDLC03Doctor801
+ToggleCreatureModel "NVDLC03_BrainBot_Mouth_SM.NIF" 0 NVDLC03Doctor801
+
+ToggleCreatureModel "nvdlc03_brainbot_eyel_m_dr0.nif" 1 NVDLC03DoctorO01
+ToggleCreatureModel "NVDLC03_BrainBot_EyeL_M.NIF" 0 NVDLC03DoctorO01
+ToggleCreatureModel "nvdlc03_brainbot_eyer_sm_dr0.nif" 1 NVDLC03DoctorO01
+ToggleCreatureModel "NVDLC03_BrainBot_EyeR_SM.NIF" 0 NVDLC03DoctorO01
+ToggleCreatureModel "nvdlc03_brainbot_mouth_lg_dr0.nif" 1 NVDLC03DoctorO01
+ToggleCreatureModel "NVDLC03_BrainBot_Mouth_LG.NIF" 0 NVDLC03DoctorO01
