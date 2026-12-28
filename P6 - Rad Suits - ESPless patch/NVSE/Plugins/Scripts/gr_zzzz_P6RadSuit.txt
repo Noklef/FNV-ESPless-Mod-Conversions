@@ -1,0 +1,83 @@
+; Same file name as the original script, which needs the ESP, so that this one replaces it.
+
+ref rGlove1
+ref rGlove2
+ref rList
+
+SetBipedModelPathAlt ArmorRadiationSuit 0 "RedMenace\Clothing\FO4\RadiationSuit\Outfit1M.nif"
+SetBipedModelPathAlt ArmorRadiationSuit 1 "RedMenace\Clothing\FO4\RadiationSuit\Outfit1F.nif"
+ClearArmorAltTexture ArmorRadiationSuit 1 -1
+ClearArmorAltTexture ArmorRadiationSuit 2 -1
+set rGlove1 to TempCloneForm NVRangerGloveR
+SetBipedModelPathAlt rGlove1 0 "RedMenace\Clothing\FO4\RadiationSuit\Outfit1MGloveR.nif"
+SetBipedModelPathAlt rGlove1 1 "RedMenace\Clothing\FO4\RadiationSuit\Outfit1FGloveR.nif"
+set rGlove2 to TempCloneForm NVRangerGloveL
+SetBipedModelPathAlt rGlove2 0 "RedMenace\Clothing\FO4\RadiationSuit\Outfit1MGloveL.nif"
+SetBipedModelPathAlt rGlove2 1 "RedMenace\Clothing\FO4\RadiationSuit\Outfit1FGloveL.nif"
+set rList to TempCloneForm NVRangerarmList
+ListClear rList
+ListAddForm rList rGlove1
+ListAddForm rList rGlove2
+SetBipedModelList ArmorRadiationSuit rList
+
+SetBipedModelPathAlt ArmorRadiationSuitAdvanced 0 "RedMenace\Clothing\FO4\RadiationSuit\OutfitAdvancedM.nif"
+SetBipedModelPathAlt ArmorRadiationSuitAdvanced 1 "RedMenace\Clothing\FO4\RadiationSuit\OutfitAdvancedF.nif"
+ClearArmorAltTexture ArmorRadiationSuitAdvanced 1 -1
+ClearArmorAltTexture ArmorRadiationSuitAdvanced 2 -1
+set rGlove1 to TempCloneForm NVRangerGloveR
+SetBipedModelPathAlt rGlove1 0 "RedMenace\Clothing\FO4\RadiationSuit\OutfitAdvancedMGloveR.nif"
+SetBipedModelPathAlt rGlove1 1 "RedMenace\Clothing\FO4\RadiationSuit\OutfitAdvancedFGloveR.nif"
+set rGlove2 to TempCloneForm NVRangerGloveL
+SetBipedModelPathAlt rGlove2 0 "RedMenace\Clothing\FO4\RadiationSuit\OutfitAdvancedMGloveL.nif"
+SetBipedModelPathAlt rGlove2 1 "RedMenace\Clothing\FO4\RadiationSuit\OutfitAdvancedFGloveL.nif"
+set rList to TempCloneForm NVRangerarmList
+ListClear rList
+ListAddForm rList rGlove1
+ListAddForm rList rGlove2
+SetBipedModelList ArmorRadiationSuitAdvanced rList
+
+SetBipedModelPathAlt MS03EnvironmentSuit 0 "RedMenace\Clothing\FO4\RadiationSuit\OutfitEnvironmentM.nif"
+SetBipedModelPathAlt MS03EnvironmentSuit 1 "RedMenace\Clothing\FO4\RadiationSuit\OutfitEnvironmentF.nif"
+ClearArmorAltTexture MS03EnvironmentSuit 1 -1
+ClearArmorAltTexture MS03EnvironmentSuit 2 -1
+set rGlove1 to TempCloneForm NVRangerGloveL
+SetBipedModelPathAlt rGlove1 0 "RedMenace\Clothing\FO4\RadiationSuit\OutfitEnvironmentMGloveL.nif"
+SetBipedModelPathAlt rGlove1 1 "RedMenace\Clothing\FO4\RadiationSuit\OutfitEnvironmentFGloveL.nif"
+set rGlove2 to TempCloneForm NVRangerGloveR
+SetBipedModelPathAlt rGlove2 0 "RedMenace\Clothing\FO4\RadiationSuit\OutfitEnvironmentMGloveR.nif"
+SetBipedModelPathAlt rGlove2 1 "RedMenace\Clothing\FO4\RadiationSuit\OutfitEnvironmentFGloveR.nif"
+set rList to TempCloneForm NVRangerarmList
+ListClear rList
+ListAddForm rList rGlove1
+ListAddForm rList rGlove2
+SetBipedModelList MS03EnvironmentSuit rList
+
+SetBipedModelPathAlt OutfitEnclaveScientist 0 "RedMenace\Clothing\FO4\RadiationSuit\OutfitEnclaveM.nif"
+SetBipedModelPathAlt OutfitEnclaveScientist 1 "RedMenace\Clothing\FO4\RadiationSuit\OutfitEnclaveF.nif"
+set rGlove1 to TempCloneForm NVRangerGloveL
+SetBipedModelPathAlt rGlove1 0 "RedMenace\Clothing\FO4\RadiationSuit\OutfitEnclaveMGloveL.nif"
+SetBipedModelPathAlt rGlove1 1 "RedMenace\Clothing\FO4\RadiationSuit\OutfitEnclaveFGloveL.nif"
+set rGlove2 to TempCloneForm NVRangerGloveR
+SetBipedModelPathAlt rGlove2 0 "RedMenace\Clothing\FO4\RadiationSuit\OutfitEnclaveMGloveR.nif"
+SetBipedModelPathAlt rGlove2 1 "RedMenace\Clothing\FO4\RadiationSuit\OutfitEnclaveFGloveR.nif"
+set rList to TempCloneForm NVRangerarmList
+ListClear rList
+ListAddForm rList rGlove1
+ListAddForm rList rGlove2
+SetBipedModelList OutfitEnclaveScientist rList
+
+SetBipedModelPathAlt OutfitUniqueEnclaveScientist 0 "RedMenace\Clothing\FO4\RadiationSuit\OutfitAllPurposeM.nif"
+SetBipedModelPathAlt OutfitUniqueEnclaveScientist 1 "RedMenace\Clothing\FO4\RadiationSuit\OutfitAllPurposeF.nif"
+ClearArmorAltTexture OutfitUniqueEnclaveScientist 1 -1
+ClearArmorAltTexture OutfitUniqueEnclaveScientist 2 -1
+set rGlove1 to TempCloneForm NVRangerGloveR
+SetBipedModelPathAlt rGlove1 0 "RedMenace\Clothing\FO4\RadiationSuit\OutfitAllPurposeMGloveR.nif"
+SetBipedModelPathAlt rGlove1 1 "RedMenace\Clothing\FO4\RadiationSuit\OutfitAllPurposeFGloveR.nif"
+set rGlove2 to TempCloneForm NVRangerGloveL
+SetBipedModelPathAlt rGlove2 0 "RedMenace\Clothing\FO4\RadiationSuit\OutfitAllPurposeMGloveL.nif"
+SetBipedModelPathAlt rGlove2 1 "RedMenace\Clothing\FO4\RadiationSuit\OutfitAllPurposeFGloveL.nif"
+set rList to TempCloneForm NVRangerarmList
+ListClear rList
+ListAddForm rList rGlove1
+ListAddForm rList rGlove2
+SetBipedModelList OutfitUniqueEnclaveScientist rList

@@ -1,0 +1,29 @@
+ref rSound
+
+set rSound to TempCloneForm WPNLightMGReloadPt1
+SetEditorID rSound "AWOM277Open"
+SetSoundSourceFile rSound "fx\alta\m277_open.wav"
+
+set rSound to TempCloneForm WPNLightMGReloadPt1
+SetEditorID rSound "AWOM277Close"
+SetSoundSourceFile rSound "fx\alta\m277_close.wav"
+
+set rSound to TempCloneForm WPNLightMGReloadPt1
+SetEditorID rSound "AWOM277Magout"
+SetSoundSourceFile rSound "fx\alta\m277_magout.wav"
+
+set rSound to TempCloneForm WPNLightMGReloadPt1
+SetEditorID rSound "AWOM277Magin"
+SetSoundSourceFile rSound "fx\alta\m277_magin2.wav"
+
+set rSound to TempCloneForm WPNLightMGReloadPt1
+SetEditorID rSound "AWOM277Pull"
+SetSoundSourceFile rSound "fx\alta\m277_pull.wav"
+
+set rSound to TempCloneForm WPNLightMGReloadPt1
+SetEditorID rSound "AWOM277Push"
+SetSoundSourceFile rSound "fx\alta\m277_push.wav"
+
+set rSound to TempCloneForm WPNLightMGReloadPt1
+SetEditorID rSound "AWOM277Belt"
+SetSoundSourceFile rSound "fx\alta\m277_belt.wav"

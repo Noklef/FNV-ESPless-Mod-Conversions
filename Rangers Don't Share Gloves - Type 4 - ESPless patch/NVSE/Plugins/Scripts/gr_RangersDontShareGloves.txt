@@ -1,0 +1,20 @@
+ref rGlove1
+ref rGlove2
+ref rList
+
+set rGlove1 to TempCloneForm NVRangerGloveR
+SetBipedModelPathAlt rGlove1 0 "armor\patrolgloves\m\nv_rangm_rh.nif"
+SetBipedModelPathAlt rGlove1 1 "armor\patrolgloves\f\nv_rangf_rh.nif"
+set rGlove2 to TempCloneForm NVRangerGloveL
+SetBipedModelPathAlt rGlove2 0 "armor\patrolgloves\m\nv_rangm_lh.nif"
+SetBipedModelPathAlt rGlove2 1 "armor\patrolgloves\f\nv_rangf_lh.nif"
+set rList to TempCloneForm NVRangerarmList
+ListClear rList
+ListAddForm rList rGlove1
+ListAddForm rList rGlove2
+
+SetBipedModelList ArmorNVNCRRangerPatrol rList
+SetBipedModelList OutfitNCRRangerCivilian01 rList
+SetBipedModelList OutfitNCRRangerCivilian02 rList
+SetBipedModelList OutfitNCRRangerCivilian03 rList
+SetBipedModelList OutfitCass rList
