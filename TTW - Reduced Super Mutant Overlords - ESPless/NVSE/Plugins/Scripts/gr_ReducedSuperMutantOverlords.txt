@@ -1,0 +1,12 @@
+; Dilutes Overlords from 1 in 4 to 1 in 9
+; Arguments: list, creature, level, count, health
+LeveledListAddForm EncSuperMutantGunDC VarSupermutant1GunDC 7 1 1
+LeveledListAddForm EncSuperMutantGunDC VarSupermutant1GunDC 16 1 1
+LeveledListAddForm EncSuperMutantGunDC VarSupermutant2GunDC 16 1 1
+LeveledListAddForm EncSuperMutantGunDC VarSupermutant2GunDC 28 1 1
+LeveledListAddForm EncSuperMutantGunDC VarSupermutant3GunDC 28 1 1
+LeveledListAddForm EncSuperMutantMeleeDC VarSupermutant1MeleeDC 7 1 1
+LeveledListAddForm EncSuperMutantMeleeDC VarSupermutant1MeleeDC 16 1 1
+LeveledListAddForm EncSuperMutantMeleeDC VarSupermutant2MeleeDC 16 1 1
+LeveledListAddForm EncSuperMutantMeleeDC VarSupermutant2MeleeDC 31 1 1
+LeveledListAddForm EncSuperMutantMeleeDC VarSupermutant3MeleeDC 31 1 1
