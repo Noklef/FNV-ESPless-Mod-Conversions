@@ -1,0 +1,908 @@
+ref rSound
+
+; PickUpAbraxoCleaner
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\abraxo\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound SugarBombs01 rSound
+SetPickupSound AbraxoCleaner rSound
+SetPickupSound IrradiatedSugarBombs01 rSound
+
+; PickUpBoxOfDeteregent
+set rSound to TempCloneForm WPNRifleAssaultReloadChamber
+SetSoundSourceFile rSound "fx\pickup sounds\boxofdetergent\"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 11 100
+SetSoundFlag rSound 12 0
+SetPickupSound BoxDetergent rSound
+
+; PickUpAshtray
+set rSound to TempCloneForm DRSGateTenpennyClose
+SetSoundSourceFile rSound "fx\pickup sounds\ashtray.wav"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound Ashtray rSound
+if IsModLoaded "Zeta.esm"
+	SetPickupSound (GetFormFromMod "Zeta.esm" "00a9e6") rSound ; DLC05AlienCrystalLarge
+	SetPickupSound (GetFormFromMod "Zeta.esm" "00a9e9") rSound ; DLC05AlienCrystalSmall
+endif
+
+; PickUpBattery
+set rSound to TempCloneForm ITMRifleDown
+SetSoundSourceFile rSound "fx\pickup sounds\battery.wav"
+SetSoundTraitNumeric rSound 1 800
+SetPickupSound FissionBattery rSound
+
+; PickUpBooks
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\books\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound VBSPsychologyBook rSound
+SetPickupSound PreWarBook rSound
+SetPickupSound BurnedBook08 rSound
+SetPickupSound BurnedBook07 rSound
+SetPickupSound BurnedBook06 rSound
+SetPickupSound BurnedBook05 rSound
+SetPickupSound BurnedBook04 rSound
+SetPickupSound BurnedBook03 rSound
+SetPickupSound BurnedBook02 rSound
+SetPickupSound BurnedBook01 rSound
+SetPickupSound BookGeneric08b rSound
+SetPickupSound BookGeneric07b rSound
+SetPickupSound BookGeneric06b rSound
+SetPickupSound BookGeneric05b rSound
+SetPickupSound BookGeneric04b rSound
+SetPickupSound BookGeneric03b rSound
+SetPickupSound BookGeneric02b rSound
+SetPickupSound BookGeneric01 rSound
+SetPickupSound MS15DeclarationRolled rSound
+SetPickupSound MS15MagnaCartaRolled rSound
+SetPickupSound MS15BillofRightsRolled rSound
+SetPickupSound MS09SealedEnvelope rSound
+SetPickupSound MS06Poster rSound
+SetPickupSound MQ04Brochure rSound
+SetPickupSound SchematicsDartGunItem rSound
+SetPickupSound SchematicsDeathclawGauntletItem rSound
+SetPickupSound SchematicsNukaCocktailItem rSound
+SetPickupSound SchematicsRailwayRifleItem rSound
+SetPickupSound SchematicsRockItLauncherItem rSound
+SetPickupSound SchematicsShishkebabItem rSound
+SetPickupSound SchematicsBottlecapMineItem rSound
+SetPickupSound MS06LincolnDiary rSound
+SetPickupSound MS06AssassinationPoster rSound
+SetPickupSound MS06DraftPoster rSound
+SetPickupSound MS15DeclarationRolledForged rSound
+SetPickupSound VBSPediatricsBook rSound
+SetPickupSound SchematicsPowderChargeItem rSound
+SetPickupSound Schematics44MagnumHandLoad rSound
+SetPickupSound SchematicsDogTagFistNote rSound
+SetPickupSound VRRCMongolsBook rSound
+if IsModLoaded "HonestHearts.esm"
+	SetPickupSound (GetFormFromMod "HonestHearts.esm" "00ae9f") rSound ; NVDLC02ZionMap
+	SetPickupSound (GetFormFromMod "HonestHearts.esm" "010729") rSound ; NVDLC02ScriptureMiscItem
+endif
+if IsModLoaded "LonesomeRoad.esm"
+	SetPickupSound (GetFormFromMod "LonesomeRoad.esm" "00c7df") rSound ; NVDLC04BlankMagazineMISC
+endif
+if IsModLoaded "PointLookout.esm"
+	SetPickupSound (GetFormFromMod "PointLookout.esm" "002f46") rSound ; DLC04FF02Book
+	SetPickupSound (GetFormFromMod "PointLookout.esm" "00a88a") rSound ; DLC04MansionLODBook
+	SetPickupSound (GetFormFromMod "PointLookout.esm" "01116d") rSound ; DLC04FF06PliksJournal
+endif
+if IsModLoaded "TaleOfTwoWastelands.esm"
+	SetPickupSound (GetFormFromMod "TaleOfTwoWastelands.esm" "008ae9") rSound ; SchematicsCryolatorItem
+	SetPickupSound (GetFormFromMod "TaleOfTwoWastelands.esm" "008b9a") rSound ; SchematicsMolotovCocktailItem
+	SetPickupSound (GetFormFromMod "TaleOfTwoWastelands.esm" "008bd4") rSound ; SchematicsSECtoMPCItem
+endif
+if IsModLoaded "DeadMoney.esm"
+	SetPickupSound (GetFormFromMod "DeadMoney.esm" "0136f4") rSound ; NVDLC01ETJournalMisc
+endif
+
+; PickUpMagazine
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\booksmagazine\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 7 1
+SetSoundFlag rSound 12 0
+SetPickupSound MagazineNVUnarmed rSound
+SetPickupSound MagazineNVSurvival rSound
+SetPickupSound MagazineNVSpeech rSound
+SetPickupSound MagazineNVSneak rSound
+SetPickupSound MagazineNVScience rSound
+SetPickupSound MagazineNVRepair rSound
+SetPickupSound MagazineNVMeleeWeapons rSound
+SetPickupSound MagazineNVMedicine rSound
+SetPickupSound MagazineNVLockpick rSound
+SetPickupSound MagazineNVGuns rSound
+SetPickupSound MagazineNVExplosives rSound
+SetPickupSound MagazineNVEnergyWeapons rSound
+SetPickupSound MagazineNVCritical rSound
+SetPickupSound MagazineNVBarter rSound
+
+; PickUpBooksSkill
+set rSound to TempCloneForm WPNMineLunchboxAttack
+SetSoundSourceFile rSound "fx\pickup sounds\booksskill\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound BookSkillUnarmed rSound
+SetPickupSound BookSkillSurvival rSound
+SetPickupSound BookSkillSpeech rSound
+SetPickupSound BookSkillSneak rSound
+SetPickupSound BookSkillScience rSound
+SetPickupSound BookSkillRepair rSound
+SetPickupSound BookSkillMelee rSound
+SetPickupSound BookSkillMedicine rSound
+SetPickupSound BookSkillLockpicking rSound
+SetPickupSound BookSkillGuns rSound
+SetPickupSound BookSkillExplosives rSound
+SetPickupSound BookSkillEnergyWeapons rSound
+SetPickupSound BookSkillBigGuns rSound
+SetPickupSound BookSkillBarter rSound
+
+; PickUpCase
+set rSound to TempCloneForm WPNRollingPinEquip
+SetSoundSourceFile rSound "fx\pickup sounds\bulletcase\"
+SetSoundFlag rSound 12 0
+SetPickupSound Case9mm rSound
+SetPickupSound Case5mm rSound
+SetPickupSound Case556mm rSound
+SetPickupSound Case127mm rSound
+SetPickupSound Case10mm rSound
+SetPickupSound Case50MG rSound
+SetPickupSound Case4570Govt rSound
+SetPickupSound Case44Magnum rSound
+SetPickupSound Case357Magnum rSound
+SetPickupSound Case308 rSound
+if IsModLoaded "HonestHearts.esm"
+	SetPickupSound (GetFormFromMod "HonestHearts.esm" "009e71") rSound ; NVDLC02Case45Auto
+endif
+if IsModLoaded "TaleOfTwoWastelands.esm"
+	SetPickupSound (GetFormFromMod "TaleOfTwoWastelands.esm" "007c7c") rSound ; Case32
+	SetPickupSound (GetFormFromMod "TaleOfTwoWastelands.esm" "01808a") rSound ; TTWBrass
+endif
+
+; PickUpCoffeeCup
+set rSound to TempCloneForm ITMRifleDown
+SetSoundSourceFile rSound "fx\pickup sounds\coffeemug\"
+SetSoundTraitNumeric rSound 1 800
+SetPickupSound CoffeeMug01 rSound
+
+; PickUpDirtyWater
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\waterdirty\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 7 1
+SetSoundFlag rSound 12 0
+SetPickupSound WaterUnpurified rSound
+SetPickupSound Milkbottle01 rSound
+SetPickupSound IrradiatedWaterUnpurified rSound
+if IsModLoaded "BrokenSteel.esm"
+	SetPickupSound (GetFormFromMod "BrokenSteel.esm" "006f62") rSound ; DLC03WQ02AquaCura
+endif
+
+; PickUpDoctorsBag
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\doctorbag.wav"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound NVDoctorBag rSound
+if IsModLoaded "HonestHearts.esm"
+	SetPickupSound (GetFormFromMod "HonestHearts.esm" "00f6f1") rSound ; NVDLC02MedicalSupplyKit
+	SetPickupSound (GetFormFromMod "HonestHearts.esm" "00f702") rSound ; NVDLC02BrokenMedicalSupplyKit
+endif
+
+; PickUpDuctTape
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\ducttape\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound DuctTape rSound
+
+; PickUpEmptyBottle
+set rSound to TempCloneForm ITMRifleDown
+SetSoundSourceFile rSound "fx\pickup sounds\bottles\"
+SetSoundTraitNumeric rSound 1 800
+SetPickupSound VCG02Bottle rSound
+SetPickupSound WhiskeyBottle01Empty01 rSound
+SetPickupSound SSBottleEmptyNoFloat rSound
+SetPickupSound SSBottleEmpty rSound
+SetPickupSound SodaBottleEmpty01 rSound
+SetPickupSound ScotchBottle01Empty01 rSound
+SetPickupSound NukaColaBottle rSound
+
+; PickUpFoodPackage
+set rSound to TempCloneForm WPNRollingPinEquip
+SetSoundSourceFile rSound "fx\pickup sounds\food\"
+SetSoundFlag rSound 12 0
+SetPickupSound SalisburySteak rSound
+SetPickupSound PotatoCrisps rSound
+SetPickupSound InstaMash rSound
+SetPickupSound FancyLadsSnackCakes rSound
+SetPickupSound DandyBoyApples rSound
+SetPickupSound Cram rSound
+SetPickupSound Bubblegum rSound
+SetPickupSound IrradiatedSalisburySteak rSound
+SetPickupSound IrradiatedPotatoCrisps rSound
+SetPickupSound IrradiatedInstaMash rSound
+SetPickupSound IrradiatedFancyLadsSnackCakes rSound
+SetPickupSound IrradiatedDandyBoyApples rSound
+SetPickupSound IrradiatedCram rSound
+SetPickupSound IrradiatedBlamcoMacandCheese rSound
+
+; PickUpMacAndCheese
+set rSound to TempCloneForm WPNRollingPinEquip
+SetSoundSourceFile rSound "fx\pickup sounds\macandcheese\"
+SetSoundTraitNumeric rSound 11 100
+SetSoundTraitNumeric rSound 12 192
+SetSoundFlag rSound 12 0
+SetPickupSound BlamcoMacandCheese rSound
+
+; PickUpGasTank
+set rSound to TempCloneForm NPCHumanSitChairUp
+SetSoundSourceFile rSound "fx\pickup sounds\gascan.wav"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound MotorcycleGasTank rSound
+
+; PickUpGlassCup
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\drinkingglass\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound DrinkingGlass02 rSound
+SetPickupSound DrinkingGlass01 rSound
+SetPickupSound MS10TestTubeEmpty rSound
+if IsModLoaded "PointLookout.esm"
+	SetPickupSound (GetFormFromMod "PointLookout.esm" "010bc5") rSound ; DLC04LighthouseBulb
+endif
+
+; PickUpGlassPitcher
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\glasspitcher\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound GlassPitcher01 rSound
+
+; PickUpHerb2
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\herb\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound NVFreshHoneyMesquiteFruit rSound
+SetPickupSound JalapenoPepper rSound
+SetPickupSound BrocFlower rSound
+
+; PickUpShotgunHullBox
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\shotgunshellbox\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundTraitNumeric rSound 2 -5
+SetSoundFlag rSound 0 1
+SetSoundFlag rSound 12 0
+SetPickupSound BoxHull20Ga rSound
+SetPickupSound BoxHull12Ga rSound
+
+; PickUpLawnMowerBlade
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\blade.wav"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound LawnmowerBlade rSound
+
+; PickUpLead
+set rSound to TempCloneForm WPNRollingPinEquip
+SetSoundSourceFile rSound "fx\pickup sounds\lead\"
+SetSoundFlag rSound 12 0
+SetPickupSound Lead rSound
+
+; PickUpLockPick
+set rSound to TempCloneForm NPCMoleRatIdle
+SetSoundSourceFile rSound "fx\pickup sounds\bobby pin\"
+SetSoundTraitNumeric rSound 1 1500
+SetSoundFlag rSound 12 0
+SetPickupSound Lockpick rSound
+
+; PickUpMentats
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\mentats\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound NVFixer rSound
+SetPickupSound Mentats rSound
+SetPickupSound PartyTimeMentats rSound
+SetPickupSound MS15Mentat01 rSound
+SetPickupSound MS15Mentat02 rSound
+SetPickupSound MS15Mentat03 rSound
+if IsModLoaded "HonestHearts.esm"
+	SetPickupSound (GetFormFromMod "HonestHearts.esm" "00f85d") rSound ; NVDLC02LilScoutLunch
+endif
+
+; PickUpMetallicMisc1
+set rSound to TempCloneForm NPCMoleRatIdle
+SetSoundSourceFile rSound "fx\pickup sounds\miscmetallic.wav"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound PilotLight rSound
+SetPickupSound MQ05Fuse rSound
+if IsModLoaded "BrokenSteel.esm"
+	SetPickupSound (GetFormFromMod "BrokenSteel.esm" "00641e") rSound ; DLC03PresMetroFuse
+endif
+if IsModLoaded "DeadMoney.esm"
+	SetPickupSound (GetFormFromMod "DeadMoney.esm" "00e2d2") rSound ; NVDLC01Gala02Fuse
+endif
+
+; PickUpMetallicMisc2
+set rSound to TempCloneForm NPCMoleRatIdle
+SetSoundSourceFile rSound "fx\pickup sounds\miscmetallic2.wav"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound Clipboard04 rSound
+SetPickupSound Clipboard03 rSound
+SetPickupSound Clipboard02 rSound
+SetPickupSound Clipboard01 rSound
+
+; PickUpMetallicMisc3
+set rSound to TempCloneForm NPCBrahminIdleMoo
+SetSoundSourceFile rSound "fx\pickup sounds\miscmetallic3.wav"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound WoodChipper rSound
+SetPickupSound Iron rSound
+SetPickupSound SteamGaugeAssembly rSound
+SetPickupSound MS03Observer rSound
+if IsModLoaded "ThePitt.esm"
+	SetPickupSound (GetFormFromMod "ThePitt.esm" "0032de") rSound ; DLC01SteelPlate
+endif
+if IsModLoaded "PointLookout.esm"
+	SetPickupSound (GetFormFromMod "PointLookout.esm" "0084a1") rSound ; DLC04Jammer
+endif
+
+; PickUpMetallicMisc5
+set rSound to TempCloneForm NPCMoleRatIdle
+SetSoundSourceFile rSound "fx\pickup sounds\miscmetallic5.wav"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound LeafBlower rSound
+SetPickupSound VacuumCleaner rSound
+SetPickupSound RRControlCollar rSound
+SetPickupSound MS13CollarMiscObj rSound
+if IsModLoaded "TaleOfTwoWastelands.esm"
+	SetPickupSound (GetFormFromMod "TaleOfTwoWastelands.esm" "008aeb") rSound ; CoolantComponent
+endif
+if IsModLoaded "Zeta.esm"
+	SetPickupSound (GetFormFromMod "Zeta.esm" "00bdfc") rSound ; DLC05ButtercupToy
+endif
+if IsModLoaded "OldWorldBlues.esm"
+	SetPickupSound (GetFormFromMod "OldWorldBlues.esm" "014248") rSound ; NVDLC03DamagedCollar
+endif
+
+; PickUpMetallicMisc8
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\miscmetallic8.wav"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound MotorcycleHandbrake rSound
+if IsModLoaded "HonestHearts.esm"
+	SetPickupSound (GetFormFromMod "HonestHearts.esm" "0093c4") rSound ; NVDLC02WalkieTalkie
+endif
+
+; PickUpMetalPot
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\metalpot\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound PotCookingMetal rSound
+SetPickupSound CoffeeKettle rSound
+SetPickupSound BigPot rSound
+SetPickupSound PanCookingMetal rSound
+if IsModLoaded "TaleOfTwoWastelands.esm"
+	SetPickupSound (GetFormFromMod "TaleOfTwoWastelands.esm" "008d55") rSound ; DrainedLiquidNitrogenTank
+endif
+
+; PickUpMisc1
+set rSound to TempCloneForm NPCMoleRatIdle
+SetSoundSourceFile rSound "fx\pickup sounds\misc.wav"
+SetSoundTraitNumeric rSound 1 1500
+SetSoundFlag rSound 12 0
+SetPickupSound TeddyBear01 rSound
+SetPickupSound VMS13TeddyBear rSound
+SetPickupSound NellisTeddyBear rSound
+SetPickupSound FortMelodyBear rSound
+SetPickupSound VBSBarnabasBear rSound
+
+; PickUpMisc2
+set rSound to TempCloneForm NPCMoleRatIdle
+SetSoundSourceFile rSound "fx\pickup sounds\misc2.wav"
+SetSoundTraitNumeric rSound 1 1500
+SetSoundFlag rSound 12 0
+SetPickupSound MS18FinGeomapper rSound
+SetPickupSound MS08AndroidComponent rSound
+if IsModLoaded "HonestHearts.esm"
+	SetPickupSound (GetFormFromMod "HonestHearts.esm" "0112f5") rSound ; NVDLC02CompassModule
+endif
+if IsModLoaded "OldWorldBlues.esm"
+	SetPickupSound (GetFormFromMod "OldWorldBlues.esm" "014247") rSound ; NVDLC03SpareComponent
+endif
+
+; PickUpMisc3
+set rSound to TempCloneForm NPCMoleRatIdle
+SetSoundSourceFile rSound "fx\pickup sounds\misc3.wav"
+SetSoundTraitNumeric rSound 1 1500
+SetSoundFlag rSound 12 0
+SetPickupSound Yeast rSound
+
+; PickUpMisc4
+set rSound to TempCloneForm NPCMoleRatIdle
+SetSoundSourceFile rSound "fx\pickup sounds\misc4.wav"
+SetSoundTraitNumeric rSound 1 1500
+SetSoundFlag rSound 12 0
+SetPickupSound MS06ActionAbe rSound
+
+; PickUpMisc6
+set rSound to TempCloneForm NPCMoleRatIdle
+SetSoundSourceFile rSound "fx\pickup sounds\misc6.wav"
+SetSoundTraitNumeric rSound 1 1500
+SetSoundFlag rSound 12 0
+SetPickupSound Plunger rSound
+SetPickupSound Basketball rSound
+
+; PickUpLeatherAndHide
+set rSound to TempCloneForm WPNRifleAssaultReloadChamber
+SetSoundSourceFile rSound "fx\pickup sounds\leatherandhide\"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 11 100
+SetSoundTraitNumeric rSound 12 192
+SetSoundFlag rSound 12 0
+SetPickupSound NVDogHide rSound
+SetPickupSound NVCoyoteHide rSound
+SetPickupSound GeckoGoldenHideTanned rSound
+SetPickupSound GeckoHideTanned rSound
+SetPickupSound GeckoFireHideTanned rSound
+SetPickupSound GeckoGoldenHide rSound
+SetPickupSound GeckoHide rSound
+SetPickupSound GeckoFireHide rSound
+if IsModLoaded "TaleOfTwoWastelands.esm"
+	SetPickupSound (GetFormFromMod "TaleOfTwoWastelands.esm" "008aea") rSound ; GardenHose
+endif
+if IsModLoaded "HonestHearts.esm"
+	SetPickupSound (GetFormFromMod "HonestHearts.esm" "00f84b") rSound ; NVDLC02GeckoGreenHide
+	SetPickupSound (GetFormFromMod "HonestHearts.esm" "0110fc") rSound ; NVDLC02GeckoGreenHideTanned
+endif
+if IsModLoaded "LonesomeRoad.esm"
+	SetPickupSound (GetFormFromMod "LonesomeRoad.esm" "00930f") rSound ; NVDLC04TunnelerHide
+endif
+
+; PickUpMisc13
+set rSound to TempCloneForm WPNRifleHuntingReloadSM
+SetSoundSourceFile rSound "fx\pickup sounds\misc5.wav"
+SetSoundFlag rSound 12 0
+SetPickupSound DeathclawHand rSound
+if IsModLoaded "HonestHearts.esm"
+	SetPickupSound (GetFormFromMod "HonestHearts.esm" "00994c") rSound ; NVDLC02GhostofShePaw
+endif
+if IsModLoaded "LonesomeRoad.esm"
+	SetPickupSound (GetFormFromMod "LonesomeRoad.esm" "00ca7d") rSound ; NVDLC04DeathclawHandUnique
+endif
+
+; PickUpMisc14
+set rSound to TempCloneForm TRPPressurePlate
+SetSoundSourceFile rSound "fx\pickup sounds\eggtimer.wav"
+SetSoundTraitNumeric rSound 1 1500
+SetSoundFlag rSound 12 0
+SetPickupSound EggTimer rSound
+SetPickupSound Harmonica01 rSound
+if IsModLoaded "HonestHearts.esm"
+	SetPickupSound (GetFormFromMod "HonestHearts.esm" "0093c3") rSound ; NVDLC02Compass
+	SetPickupSound (GetFormFromMod "HonestHearts.esm" "00aaef") rSound ; NVDLC02BrokenCompass
+endif
+if IsModLoaded "BrokenSteel.esm"
+	SetPickupSound (GetFormFromMod "BrokenSteel.esm" "006530") rSound ; DLC03SignalScrambler
+endif
+if IsModLoaded "PointLookout.esm"
+	SetPickupSound (GetFormFromMod "PointLookout.esm" "010bc3") rSound ; DLC04FishingPole
+endif
+if IsModLoaded "Zeta.esm"
+	SetPickupSound (GetFormFromMod "Zeta.esm" "009a36") rSound ; DLC05RobotControlItem
+endif
+
+; PickUpPencil
+set rSound to TempCloneForm WPNRifleHuntingReloadSM
+SetSoundSourceFile rSound "fx\pickup sounds\pencil.wav"
+SetSoundFlag rSound 12 0
+SetPickupSound Pencil01 rSound
+
+; PickUpPills
+set rSound to TempCloneForm ITMRifleDown
+SetSoundSourceFile rSound "fx\pickup sounds\pills\"
+SetSoundTraitNumeric rSound 1 800
+SetPickupSound RadX rSound
+SetPickupSound Buffout rSound
+SetPickupSound NVCateye rSound
+
+; PickUpPlate
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\plates\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound PlateDinnerCeramic rSound
+SetPickupSound Plate03 rSound
+SetPickupSound Plate02 rSound
+SetPickupSound Plate01 rSound
+SetPickupSound DinnerPlate01 rSound
+
+; PickUpPoolBall
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\poolball.wav"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound poolcueball rSound
+SetPickupSound PoolBall rSound
+SetPickupSound pool8ball rSound
+SetPickupSound pool5ball rSound
+SetPickupSound pool2ball rSound
+SetPickupSound pool13ball rSound
+SetPickupSound pool10ball rSound
+SetPickupSound MS01Lucky8ball rSound
+
+; PickUpPorkNBeans
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\porkandbeans\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound PorkNBeans rSound
+SetPickupSound IrradiatedPorkNBeans rSound
+
+; PickUpPressureCooker
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\pressurecooker\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound PressureCooker rSound
+
+; PickUpPrimer
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\primer\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound PrimerSmallRifle rSound
+SetPickupSound PrimerSmallPistol rSound
+SetPickupSound PrimerShotshell rSound
+SetPickupSound PrimerLargeRifle rSound
+SetPickupSound PrimerLargePistol rSound
+SetPickupSound Primer50MG rSound
+if IsModLoaded "TaleOfTwoWastelands.esm"
+	SetPickupSound (GetFormFromMod "TaleOfTwoWastelands.esm" "01808d") rSound ; TTWPrimer
+endif
+
+; PickUpPrimerBox
+set rSound to TempCloneForm WPNRollingPinEquip
+SetSoundSourceFile rSound "fx\pickup sounds\primerbox\"
+SetSoundFlag rSound 12 0
+SetPickupSound BoxPrimersSmallRifle rSound
+SetPickupSound BoxPrimersSmallPistol rSound
+SetPickupSound BoxPrimersShotshell rSound
+SetPickupSound BoxPrimersLargeRifle rSound
+SetPickupSound BoxPrimersLargePistol rSound
+SetPickupSound BoxPrimers50MG rSound
+SetPickupSound MS06Pennies rSound
+
+; PickUpPurifiedWater
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\waterpurified\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundTraitNumeric rSound 7 45
+SetSoundFlag rSound 7 1
+SetSoundFlag rSound 12 0
+SetPickupSound WaterPurified rSound
+if IsModLoaded "LonesomeRoad.esm"
+	SetPickupSound (GetFormFromMod "LonesomeRoad.esm" "009180") rSound ; NVDLC04RushingWater
+endif
+if IsModLoaded "BrokenSteel.esm"
+	SetPickupSound (GetFormFromMod "BrokenSteel.esm" "00104f") rSound ; DLC03AquaPura
+endif
+
+; PickUpRadAway
+set rSound to TempCloneForm NPCHumanSitChairUp
+SetSoundSourceFile rSound "fx\pickup sounds\bloodpack.wav"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound RadAway rSound
+SetPickupSound BloodPack rSound
+if IsModLoaded "BrokenSteel.esm"
+	SetPickupSound (GetFormFromMod "BrokenSteel.esm" "009f95") rSound ; DLC03SuperMutantBlood
+endif
+
+; PickUpScissors
+set rSound to TempCloneForm WPNRollingPinUnequip
+SetSoundSourceFile rSound "fx\pickup sounds\scissors.wav"
+SetSoundFlag rSound 12 0
+SetPickupSound SurgicalScissors01 rSound
+SetPickupSound SurgicalForceps01 rSound
+
+; PickUpScrapElectronics
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\scrapelectronics\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound ScrapElectronics rSound
+
+; PickUpScrapMetal
+set rSound to TempCloneForm ITMRifleDown
+SetSoundSourceFile rSound "fx\pickup sounds\scrapmetal\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 7 1
+SetPickupSound SpareParts rSound
+
+; PickUpShotGlass
+set rSound to TempCloneForm DRSGateTenpennyClose
+SetSoundSourceFile rSound "fx\pickup sounds\shotglass.wav"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound ShotGlass01 rSound
+
+; PickUpShotgunHull
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\shotgunshell\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound Hull20Ga rSound
+SetPickupSound Hull12Ga rSound
+if IsModLoaded "TaleOfTwoWastelands.esm"
+	SetPickupSound (GetFormFromMod "TaleOfTwoWastelands.esm" "01808b") rSound ; TTWPlastic
+endif
+
+; PickUpSpatula
+set rSound to TempCloneForm NPCMoleRatIdle
+SetSoundSourceFile rSound "fx\pickup sounds\spatula.wav"
+SetSoundTraitNumeric rSound 1 1500
+SetSoundFlag rSound 12 0
+SetPickupSound Spatula01 rSound
+
+; PickUpSurgicalTubing
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\surgicaltubing\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound SurgicalTubing rSound
+if IsModLoaded "LonesomeRoad.esm"
+	SetPickupSound (GetFormFromMod "LonesomeRoad.esm" "00917f") rSound ; NVDLC04Tourniquet
+endif
+
+; PickUpTinCan
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\tincan\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound TinCan02 rSound
+SetPickupSound TinCan01 rSound
+
+; PickUpTurpentine
+set rSound to TempCloneForm NPCMoleRatIdle
+SetSoundSourceFile rSound "fx\pickup sounds\turpentine\"
+SetSoundTraitNumeric rSound 1 1500
+SetSoundFlag rSound 12 0
+SetPickupSound Turpentine rSound
+SetPickupSound MS15Ink rSound
+
+; PickUpConductor
+set rSound to TempCloneForm WPNRifleAssaultReloadChamber
+SetSoundSourceFile rSound "fx\pickup sounds\conductor\"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 11 100
+SetSoundFlag rSound 12 0
+SetPickupSound Conductor rSound
+
+; PickUpCutlery
+set rSound to TempCloneForm ITMRifleDown
+SetSoundSourceFile rSound "fx\pickup sounds\cutlery\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 7 1
+SetPickupSound Spoon01 rSound
+SetPickupSound Spork01 rSound
+SetPickupSound Fork01 rSound
+
+; PickUpSensorModule
+set rSound to TempCloneForm NPCHumanUsingStimpak
+SetSoundSourceFile rSound "fx\pickup sounds\sensormodule\"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 7 1
+SetSoundFlag rSound 12 0
+SetPickupSound SensorModule rSound
+
+; PickUpWrench
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\wrench\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound Wrench01 rSound
+
+; PickUpMedicalBrace
+set rSound to TempCloneForm WPNRifleAssaultReloadChamber
+SetSoundSourceFile rSound "fx\pickup sounds\medicalbrace\"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 11 100
+SetSoundFlag rSound 12 0
+SetPickupSound MedicalBraceNew rSound
+SetPickupSound MedicalBrace rSound
+
+; PickUpLeatherBelt
+set rSound to TempCloneForm UIItemTakeAll
+SetSoundSourceFile rSound "fx\pickup sounds\leatherbelt\"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 11 100
+SetPickupSound LeatherBelt rSound
+
+; PickUpWonderglue
+set rSound to TempCloneForm WPNRollingPinEquip
+SetSoundSourceFile rSound "fx\pickup sounds\wonderglue\"
+SetSoundFlag rSound 7 1
+SetSoundFlag rSound 12 0
+SetPickupSound WonderGlue rSound
+
+; PickUpChessboard
+set rSound to TempCloneForm ITMRifleDown
+SetSoundSourceFile rSound "fx\pickup sounds\chessboard\"
+SetSoundTraitNumeric rSound 1 800
+SetPickupSound Chessboard rSound
+
+; PickUpCuttingBoard
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\cuttingboard\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound BoardCutting rSound
+
+; PickUpHammer
+set rSound to TempCloneForm UIItemTakeAll
+SetSoundSourceFile rSound "fx\pickup sounds\hammer\"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 11 100
+SetPickupSound Hammer01 rSound
+
+; PickUpPaintGun
+set rSound to TempCloneForm UIItemTakeAll
+SetSoundSourceFile rSound "fx\pickup sounds\paintgun\"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 11 100
+SetPickupSound PaintGun rSound
+
+; PickUpCamera
+set rSound to TempCloneForm UIItemTakeAll
+SetSoundSourceFile rSound "fx\pickup sounds\camera\"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 11 100
+SetPickupSound Camera rSound
+
+; PickUpJarOfPowder
+set rSound to TempCloneForm WPNRifleAssaultReloadChamber
+SetSoundSourceFile rSound "fx\pickup sounds\jarofpowder\"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 11 100
+SetSoundFlag rSound 12 0
+SetPickupSound JarRiflePowder rSound
+SetPickupSound JarPistolPowder rSound
+
+; PickUpLunchbox
+set rSound to TempCloneForm WPNRifleAssaultReloadChamber
+SetSoundSourceFile rSound "fx\pickup sounds\lunchbox\"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 11 100
+SetSoundFlag rSound 12 0
+SetPickupSound Lunchbox rSound
+SetPickupSound TrailMix rSound
+SetPickupSound CaravanLunch rSound
+
+; PickUpPackOfCigarettes
+set rSound to TempCloneForm WPNRifleAssaultReloadChamber
+SetSoundSourceFile rSound "fx\pickup sounds\packofciggies\"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 11 100
+SetSoundFlag rSound 12 0
+SetPickupSound CigarettePack rSound
+
+; PickUpToyCar
+set rSound to TempCloneForm WPNPistol10mmJam
+SetSoundSourceFile rSound "fx\pickup sounds\toy car\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundFlag rSound 12 0
+SetPickupSound ToyCar rSound
+SetPickupSound CuddlesToyCar rSound
+
+; PickUpCrutch
+set rSound to TempCloneForm ITMRifleDown
+SetSoundSourceFile rSound "fx\pickup sounds\crutch\"
+SetSoundTraitNumeric rSound 1 800
+SetPickupSound Crutch rSound
+
+; PickUpCartonOfCigarettes
+set rSound to TempCloneForm WPNRifleAssaultReloadChamber
+SetSoundSourceFile rSound "fx\pickup sounds\cartonofciggies\"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 11 100
+SetSoundFlag rSound 12 0
+SetPickupSound CigaretteCarton rSound
+
+; PickUpStimpak
+set rSound to TempCloneForm WPNRifleAssaultReloadChamber
+SetSoundSourceFile rSound "fx\pickup sounds\stimpak\"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 11 100
+SetSoundTraitNumeric rSound 12 192
+SetSoundFlag rSound 12 0
+SetPickupSound Stimpak rSound
+
+; PickUpToaster
+set rSound to TempCloneForm WPNMineLunchboxAttack
+SetSoundSourceFile rSound "fx\pickup sounds\toaster\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundTraitNumeric rSound 11 100
+SetSoundTraitNumeric rSound 12 192
+SetSoundFlag rSound 12 0
+SetPickupSound ToasterPrewar rSound
+SetPickupSound ToasterPostwar rSound
+
+; PickUpLiquidSample
+set rSound to TempCloneForm WPNRifleAssaultReloadChamber
+SetSoundSourceFile rSound "fx\pickup sounds\liquidsample\"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 11 100
+SetSoundTraitNumeric rSound 12 192
+SetSoundFlag rSound 12 0
+SetPickupSound NVCentaurBlood rSound
+SetPickupSound NightStalkerBlood rSound
+
+; PickUpBaseballGlove
+set rSound to TempCloneForm WPNRollingPinEquip
+SetSoundSourceFile rSound "fx\pickup sounds\baseballglove\"
+SetSoundTraitNumeric rSound 11 100
+SetSoundTraitNumeric rSound 12 192
+SetSoundFlag rSound 12 0
+SetPickupSound BaseballGlove rSound
+
+; PickUpHotPlate
+set rSound to TempCloneForm WPNMineLunchboxAttack
+SetSoundSourceFile rSound "fx\pickup sounds\hotplate\"
+SetSoundTraitNumeric rSound 1 800
+SetSoundTraitNumeric rSound 11 100
+SetSoundTraitNumeric rSound 12 192
+SetSoundFlag rSound 12 0
+SetPickupSound HotPlate rSound
+
+; PickUpFlour
+set rSound to TempCloneForm WPNRifleAssaultReloadChamber
+SetSoundSourceFile rSound "fx\pickup sounds\flour\"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 11 100
+SetSoundTraitNumeric rSound 12 192
+SetSoundFlag rSound 12 0
+SetPickupSound Flour rSound
+
+; PickUpCherryBomb
+set rSound to TempCloneForm WPNRockItLauncherJam
+SetSoundSourceFile rSound "fx\pickup sounds\cherrybomb\"
+SetSoundTraitNumeric rSound 11 100
+SetSoundTraitNumeric rSound 12 192
+SetSoundFlag rSound 12 0
+SetPickupSound CherryBomb rSound
+
+; PickUpBaseball
+set rSound to TempCloneForm WPNRollingPinEquip
+SetSoundSourceFile rSound "fx\pickup sounds\baseball\"
+SetSoundTraitNumeric rSound 11 100
+SetSoundTraitNumeric rSound 12 192
+SetSoundFlag rSound 12 0
+SetPickupSound Baseball01 rSound
+
+; PickUpPreWarMoney
+set rSound to TempCloneForm WPNRifleAssaultReloadChamber
+SetSoundSourceFile rSound "fx\pickup sounds\prewarmoney\"
+SetSoundTraitNumeric rSound 0 100
+SetSoundTraitNumeric rSound 11 100
+SetSoundTraitNumeric rSound 12 192
+SetSoundFlag rSound 12 0
+SetPickupSound PrewarMoney rSound

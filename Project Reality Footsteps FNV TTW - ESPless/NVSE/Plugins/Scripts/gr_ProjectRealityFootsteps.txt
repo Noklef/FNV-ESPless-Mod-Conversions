@@ -1,0 +1,157 @@
+SetSoundSourceFile FSTEarthSneak "fx\prffnv\earth\sneak\"
+SetSoundSourceFile FSTGrassSneak "fx\prffnv\grass\sneak\"
+SetSoundSourceFile FSTMetalSneak "fx\prffnv\metal\sneak\"
+SetSoundSourceFile FSTStoneSneak "fx\prffnv\concsolid\sneak\"
+SetSoundSourceFile FSTWaterSneak "fx\prffnv\water\sneak\"
+SetSoundSourceFile FSTWoodSneak "fx\prffnv\wood\sneak\"
+SetSoundSourceFile FSTMetal "fx\prffnv\metal\walk\"
+SetSoundSourceFile FSTConcSolidLand "fx\prffnv\concsolid\land\"
+SetSoundSourceFile FSTConcSolidWalkR "fx\prffnv\concsolid\walk\"
+SetSoundSourceFile FSTConcSolidWalkL "fx\prffnv\concsolid\walk\"
+SetSoundSourceFile FSTConcSolidSneakL "fx\prffnv\concsolid\sneak\"
+SetSoundSourceFile FSTConcSolidSneakR "fx\prffnv\concsolid\sneak\"
+SetSoundSourceFile FSTConcSolidRunL "fx\prffnv\concsolid\run\"
+SetSoundSourceFile FSTConcSolidRunR "fx\prffnv\concsolid\run\"
+SetSoundSourceFile FSTMetalSolidWalkL "fx\prffnv\metal\walk\"
+SetSoundSourceFile FSTMetalSolidWalkR "fx\prffnv\metal\walk\"
+SetSoundSourceFile FSTMetalSolidSneakL "fx\prffnv\metal\sneak\"
+SetSoundSourceFile FSTMetalSolidSneakR "fx\prffnv\metal\sneak\"
+SetSoundSourceFile FSTMetalSolidLand "fx\prffnv\metal\land\"
+SetSoundSourceFile FSTMetalSolidRunL "fx\prffnv\metal\run\"
+SetSoundSourceFile FSTMetalSolidRunR "fx\prffnv\metal\run\"
+SetSoundSourceFile FSTMetalSheetWalkL "fx\prffnv\metal\walk\"
+SetSoundSourceFile FSTMetalSheetWalkR "fx\prffnv\metal\walk\"
+SetSoundSourceFile FSTMetalSheetRunL "fx\prffnv\metal\run\"
+SetSoundSourceFile FSTMetalSheetRunR "fx\prffnv\metal\run\"
+SetSoundSourceFile FSTMetalSheetSneakL "fx\prffnv\metal\sneak\"
+SetSoundSourceFile FSTMetalSheetSneakR "fx\prffnv\metal\sneak\"
+SetSoundSourceFile FSTMetalSheetLand "fx\prffnv\metal\land\"
+SetSoundSourceFile FSTConcBrokenWalkL "fx\prffnv\concbroken\walk\"
+SetSoundSourceFile FSTConcBrokenWalkR "fx\prffnv\concbroken\walk\"
+SetSoundSourceFile FSTConcBrokenLand "fx\prffnv\concbroken\land\"
+SetSoundSourceFile FSTConcBrokenRunL "fx\prffnv\concbroken\run\"
+SetSoundSourceFile FSTConcBrokenRunR "fx\prffnv\concbroken\run\"
+SetSoundSourceFile FSTConcBrokenSneakL "fx\prffnv\concbroken\sneak\"
+SetSoundSourceFile FSTConcBrokenSneakR "fx\prffnv\concbroken\sneak\"
+SetSoundSourceFile FSTDirtWalkL "fx\prffnv\dirt\walk\"
+SetSoundSourceFile FSTDirtWalkR "fx\prffnv\dirt\walk\"
+SetSoundSourceFile FSTWaterWalkL "fx\prffnv\water\walk\"
+SetSoundSourceFile FSTWaterWalkR "fx\prffnv\water\walk\"
+SetSoundSourceFile FSTWaterSneakL "fx\prffnv\water\sneak\"
+SetSoundSourceFile FSTWaterSneakR "fx\prffnv\water\sneak\"
+SetSoundSourceFile FSTWaterLand "fx\prffnv\water\land\"
+SetSoundSourceFile FSTDirtRunL "fx\prffnv\dirt\run\"
+SetSoundSourceFile FSTDirtRunR "fx\prffnv\dirt\run\"
+SetSoundSourceFile FSTDirtLand "fx\prffnv\dirt\land\"
+SetSoundSourceFile FSTWaterRunL "fx\prffnv\water\run\"
+SetSoundSourceFile FSTWaterRunR "fx\prffnv\water\run\"
+SetSoundSourceFile FSTWoodWalkL "fx\prffnv\wood\walk\"
+SetSoundSourceFile FSTWoodWalkR "fx\prffnv\wood\walk\"
+SetSoundSourceFile FSTWoodRunL "fx\prffnv\wood\run\"
+SetSoundSourceFile FSTWoodRunR "fx\prffnv\wood\run\"
+SetSoundSourceFile FSTWoodSneakL "fx\prffnv\wood\sneak\"
+SetSoundSourceFile FSTWoodSneakR "fx\prffnv\wood\sneak\"
+SetSoundSourceFile FSTWoodLand "fx\prffnv\wood\land\"
+SetSoundSourceFile FSTMetalHollowRunL "fx\prffnv\metal\run\"
+SetSoundSourceFile FSTMetalHollowRunR "fx\prffnv\metal\run\"
+SetSoundSourceFile FSTMetalHollowWalkL "fx\prffnv\metal\walk\"
+SetSoundSourceFile FSTMetalHollowWalkR "fx\prffnv\metal\walk\"
+SetSoundSourceFile FSTMetalHollowLand "fx\prffnv\metal\land\"
+SetSoundSourceFile FSTGrassWalkL "fx\prffnv\grass\walk\"
+SetSoundSourceFile FSTGrassWalkR "fx\prffnv\grass\walk\"
+SetSoundSourceFile FSTGrassSneakL "fx\prffnv\grass\sneak\"
+SetSoundSourceFile FSTGrassSneakR "fx\prffnv\grass\sneak\"
+SetSoundSourceFile FSTGrassRunL "fx\prffnv\grass\run\"
+SetSoundSourceFile FSTGrassRunR "fx\prffnv\grass\run\"
+SetSoundSourceFile FSTGrassLand "fx\prffnv\grass\land\"
+SetSoundSourceFile FSTSandWalkL "fx\prffnv\sand\walk\"
+SetSoundSourceFile FSTSandWalkR "fx\prffnv\sand\walk\"
+SetSoundSourceFile FSTSandRunL "fx\prffnv\sand\run\"
+SetSoundSourceFile FSTSandRunR "fx\prffnv\sand\run\"
+SetSoundSourceFile FSTSandLand "fx\prffnv\sand\land\"
+SetSoundSourceFile FSTSandSneakL "fx\prffnv\sand\sneak\"
+SetSoundSourceFile FSTSandSneakR "fx\prffnv\sand\sneak\"
+SetSoundSourceFile FSTDirtSneakL "fx\prffnv\dirt\sneak\"
+SetSoundSourceFile FSTDirtSneakR "fx\prffnv\dirt\sneak\"
+SetSoundSourceFile FSTDirtJump "fx\prffnv\dirt\jump\"
+SetSoundSourceFile FSTWoodJump "fx\prffnv\wood\jump\"
+SetSoundSourceFile FSTGrassJump "fx\prffnv\grass\jump\"
+SetSoundSourceFile FSTWaterJump "fx\prffnv\water\jump\"
+SetSoundSourceFile FSTConcBrokenJump "fx\prffnv\concbroken\jump\"
+SetSoundSourceFile FSTSandJump "fx\prffnv\sand\jump\"
+SetSoundSourceFile FSTMetalSolidJump "fx\prffnv\metal\jump\"
+SetSoundSourceFile FSTMetalSheetJump "fx\prffnv\metal\jump\"
+SetSoundSourceFile FSTMetalHollowJump "fx\prffnv\metal\jump\"
+SetSoundSourceFile FSTConcSolidJump "fx\prffnv\concsolid\jump\"
+; Sound flags and pitch
+SetSoundFlag FSTConcSolidWalkR 7 1
+SetSoundFlag FSTConcSolidWalkL 7 1
+SetSoundFlag FSTConcSolidSneakL 7 1
+SetSoundFlag FSTConcSolidSneakR 7 1
+SetSoundFlag FSTConcSolidRunL 7 1
+SetSoundFlag FSTConcSolidRunR 7 1
+SetSoundFlag FSTMetalSolidWalkL 7 1
+SetSoundFlag FSTMetalSolidWalkR 7 1
+SetSoundFlag FSTMetalSolidSneakL 7 1
+SetSoundFlag FSTMetalSolidSneakR 7 1
+SetSoundFlag FSTMetalSolidRunL 7 1
+SetSoundFlag FSTMetalSolidRunR 7 1
+SetSoundFlag FSTMetalSheetWalkL 7 1
+SetSoundFlag FSTMetalSheetWalkR 7 1
+SetSoundFlag FSTMetalSheetRunL 7 1
+SetSoundFlag FSTMetalSheetRunR 7 1
+SetSoundFlag FSTMetalSheetSneakL 7 1
+SetSoundFlag FSTMetalSheetSneakR 7 1
+SetSoundFlag FSTConcBrokenWalkL 7 1
+SetSoundFlag FSTConcBrokenWalkR 7 1
+SetSoundFlag FSTConcBrokenRunL 7 1
+SetSoundFlag FSTConcBrokenRunR 7 1
+SetSoundFlag FSTConcBrokenSneakL 7 1
+SetSoundFlag FSTConcBrokenSneakR 7 1
+SetSoundFlag FSTDirtWalkL 7 1
+SetSoundFlag FSTDirtWalkR 7 1
+SetSoundFlag FSTWaterWalkL 7 1
+SetSoundFlag FSTWaterWalkR 7 1
+SetSoundFlag FSTWaterSneakL 7 1
+SetSoundFlag FSTWaterSneakR 7 1
+SetSoundFlag FSTWaterLand 7 1
+SetSoundFlag FSTDirtRunL 7 1
+SetSoundFlag FSTDirtRunR 7 1
+SetSoundTraitNumeric FSTWaterRunL 2 3
+SetSoundFlag FSTWaterRunL 0 1
+SetSoundFlag FSTWaterRunL 7 1
+SetSoundFlag FSTWaterRunR 7 1
+SetSoundFlag FSTWoodWalkL 7 1
+SetSoundFlag FSTWoodWalkR 7 1
+SetSoundFlag FSTWoodRunL 7 1
+SetSoundFlag FSTWoodRunR 7 1
+SetSoundFlag FSTWoodSneakL 7 1
+SetSoundFlag FSTWoodSneakR 7 1
+SetSoundFlag FSTWoodLand 7 1
+SetSoundFlag FSTMetalHollowRunL 7 1
+SetSoundFlag FSTMetalHollowRunR 7 1
+SetSoundFlag FSTMetalHollowWalkL 7 1
+SetSoundFlag FSTMetalHollowWalkR 7 1
+SetSoundFlag FSTMetalHollowLand 7 1
+SetSoundFlag FSTGrassWalkL 7 1
+SetSoundFlag FSTGrassWalkR 7 1
+SetSoundFlag FSTGrassSneakL 7 1
+SetSoundFlag FSTGrassSneakR 7 1
+SetSoundFlag FSTGrassRunL 7 1
+SetSoundFlag FSTGrassRunR 7 1
+SetSoundFlag FSTGrassLand 7 1
+SetSoundFlag FSTSandWalkL 7 1
+SetSoundFlag FSTSandWalkR 7 1
+SetSoundFlag FSTSandRunL 7 1
+SetSoundFlag FSTSandRunR 7 1
+SetSoundFlag FSTSandLand 7 1
+SetSoundFlag FSTSandSneakL 7 1
+SetSoundFlag FSTSandSneakR 7 1
+SetSoundFlag FSTDirtSneakL 7 1
+SetSoundFlag FSTDirtSneakR 7 1
+SetSoundFlag FSTWoodJump 7 1
+SetSoundFlag FSTGrassJump 7 1
+SetSoundFlag FSTWaterJump 7 1
+SetSoundFlag FSTConcBrokenJump 7 1
+SetSoundFlag FSTSandJump 7 1
+SetSoundFlag FSTMetalHollowJump 7 1
