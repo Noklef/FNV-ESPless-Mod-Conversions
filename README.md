@@ -1,4 +1,4 @@
-# Noklef's New Vegas Fixup Emporium
+# New Vegas Fixup Emporium
 
 My personal fixes for FNV / TTW. I started turning small `.esp` plugins into JIP LN NVSE scripts because I wanted the mods without burning plugin slots on stuff a runtime script could do. A few fixes still make sense as ESPs, so those go here too.
 
