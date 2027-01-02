@@ -1,41 +1,43 @@
-# FNV ESPless Conversions
+# Noklef's New Vegas Fixup Emporium
 
-My personal conversions for FNV / TTW mods, that turns small `.esp` plugins for some mods into JIP LN NVSE scripts.
+Personal fixes and conversions for Fallout New Vegas and Tale of Two Wastelands. The ESPless conversions use JIP LN NVSE scripts to free plugin slots. ESP-based fixes keep a game plugin.
 
-This was done mainly because I wanted to use these without bumping up the max plugin limit for something that could've been done using a runtime script.
+Install each mod from its own folder in MO2. Original mod authors are welcome to use these fixes.
 
-I won't be uploading these to NexusMods, but if any of the original mod authors want to use these, they're more than happy to!
-
-## Mod Categories
+## Mod categories
 
 ### ESPless
 
-These ones replace the original mod completely.
+Mods in [mods/espless](mods/espless) replace the original mod completely.
 
-| Folder                                           | Original mod                                                                                                                       | Also needs             |
-| ------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------- |
-| `Longer Weather Transitions - ESPless`           | [Longer Weather Transitions](https://www.nexusmods.com/newvegas/mods/77205) (`Longer Weather Transitions.esp`)                     | -                      |
-| `JIP Improved Recipe Menu - ESPless`             | [JIP Improved Recipe Menu](https://www.nexusmods.com/newvegas/mods/59638) (`JIP Improved Recipe Menu.esp`)                         | -                      |
-| `No Random Hellfire Spawns - ESPless`            | [No Random Hellfire Spawns](https://www.nexusmods.com/newvegas/mods/71671) (`NoRandomHellfireSpawns.esp`)                          | TTW, JohnnyGuitar NVSE |
-| `TTW - Reduced Super Mutant Overlords - ESPless` | [TTW - Reduced Super Mutant Overlords](https://www.nexusmods.com/newvegas/mods/92643) (`TTW - Reduced Super Mutant Overlords.esp`) | TTW, JohnnyGuitar NVSE |
+| Folder | Original mod | Also needs |
+| --- | --- | --- |
+| [Longer Weather Transitions - ESPless](mods/espless/Longer%20Weather%20Transitions%20-%20ESPless) | [Longer Weather Transitions](https://www.nexusmods.com/newvegas/mods/77205) (`Longer Weather Transitions.esp`) | - |
+| [JIP Improved Recipe Menu - ESPless](mods/espless/JIP%20Improved%20Recipe%20Menu%20-%20ESPless) | [JIP Improved Recipe Menu](https://www.nexusmods.com/newvegas/mods/59638) (`JIP Improved Recipe Menu.esp`) | - |
+| [No Random Hellfire Spawns - ESPless](mods/espless/No%20Random%20Hellfire%20Spawns%20-%20ESPless) | [No Random Hellfire Spawns](https://www.nexusmods.com/newvegas/mods/71671) (`NoRandomHellfireSpawns.esp`) | TTW, JohnnyGuitar NVSE |
+| [TTW - Reduced Super Mutant Overlords - ESPless](mods/espless/TTW%20-%20Reduced%20Super%20Mutant%20Overlords%20-%20ESPless) | [TTW - Reduced Super Mutant Overlords](https://www.nexusmods.com/newvegas/mods/92643) (`TTW - Reduced Super Mutant Overlords.esp`) | TTW, JohnnyGuitar NVSE |
 
-### ESPless patch
+### ESPless patches
 
-These only replace the original mod's ESP, and still need the original mod's assets to work
+Mods in [mods/espless-patches](mods/espless-patches) replace the original ESP. Keep the original mod enabled for its assets and untick the ESP listed below.
 
-| Folder                                                         | Original mod                                                                                                                                                           | ESP to untick                         | Also needs                                          |
-| -------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- | --------------------------------------------------- |
-| `Project Reality Footsteps FNV TTW - ESPless patch`            | [Project Reality Footsteps](https://www.nexusmods.com/newvegas/mods/68430), FNV main file. Disable the separate TTW file.                                              | `Project Reality Footsteps.esp`       | JohnnyGuitar NVSE                                   |
-| `Sierra Madre Vending Machine Codes - Glowing - ESPless patch` | ["Optional Passcard" file](https://www.nexusmods.com/newvegas/mods/84080)                                                                                              | `MadrePass.esp`                       | Dead Money, JohnnyGuitar NVSE                       |
-| `Immersive Pickup Sounds Remastered FNV TTW - ESPless patch`   | [Immersive Pickup Sound - Remastered](https://www.nexusmods.com/newvegas/mods/61815). Disable the separate [TTW patch](https://www.nexusmods.com/newvegas/mods/89062). | `ImmersivePickupSoundsRemastered.esp` | JohnnyGuitar NVSE                                   |
-| `Animated Terminal Screen Savers TTW - ESPless patch`          | [Animated Terminal Screen Savers TTW](https://www.nexusmods.com/newvegas/mods/66536)                                                                                   | `AnimatedTerminalScreenSavers.esp`    | TTW, JohnnyGuitar NVSE                              |
-| `Kyu's Ballistics Fixed - TTW - ESPless patch`                 | [Kyu's Ballistics Fixed - TTW](https://www.nexusmods.com/newvegas/mods/84939)                                                                                          | `Kyu_Ballistics_TTW.esp`              | TTW, JohnnyGuitar NVSE                              |
-| `Bullet Trails - ESPless patch`                                | [Bullet Trails](https://www.nexusmods.com/newvegas/mods/75122). Let the patch overwrite its script.                                                                    | `BulletTrails.esp`                    | JohnnyGuitar NVSE, lStewieAl's Tweaks 7.55 or later |
-| `Rangers Don't Share Gloves - Type 4 - ESPless patch`          | [Rangers Don't Share Gloves](https://www.nexusmods.com/newvegas/mods/94437)                                                                                            | `Rangers Don't Share Gloves.esp`      | JohnnyGuitar NVSE                                   |
-| `P6 - Rad Suits - ESPless patch`                               | [P6 - Rad Suits](https://www.nexusmods.com/newvegas/mods/94212). Let the patch overwrite its script.                                                                   | `P6 - Rad Suits.esp`                  | JohnnyGuitar NVSE                                   |
-| `AWO - LMG - ESPless patch`                                    | [AWO - LMG](https://www.nexusmods.com/newvegas/mods/91820)                                                                                                             | `AWO LMG - 3rdPerson Sound.esp`       | JohnnyGuitar NVSE                                   |
-| `Unique Think Tank Members - ESPless patch`                    | [Unique Think Tank Members](https://www.nexusmods.com/newvegas/mods/70891)                                                                                             | `UniqueThinkTank.esp`                 | Old World Blues, JohnnyGuitar NVSE                  |
-| `Vault 34 Ghouls have Vault Suits - ESPless patch`             | [Vault 34 Ghouls have Vault Suits](https://www.nexusmods.com/newvegas/mods/75201)                                                                                      | `Vault34GhoulVaultSuits.esp`          | JohnnyGuitar NVSE                                   |
+| Folder | Original mod | ESP to untick | Also needs |
+| --- | --- | --- | --- |
+| [Project Reality Footsteps FNV TTW - ESPless patch](mods/espless-patches/Project%20Reality%20Footsteps%20FNV%20TTW%20-%20ESPless%20patch) | [Project Reality Footsteps](https://www.nexusmods.com/newvegas/mods/68430), FNV main file. Disable the separate TTW file. | `Project Reality Footsteps.esp` | JohnnyGuitar NVSE |
+| [Sierra Madre Vending Machine Codes - Glowing - ESPless patch](mods/espless-patches/Sierra%20Madre%20Vending%20Machine%20Codes%20-%20Glowing%20-%20ESPless%20patch) | ["Optional Passcard" file](https://www.nexusmods.com/newvegas/mods/84080) | `MadrePass.esp` | Dead Money, JohnnyGuitar NVSE |
+| [Immersive Pickup Sounds Remastered FNV TTW - ESPless patch](mods/espless-patches/Immersive%20Pickup%20Sounds%20Remastered%20FNV%20TTW%20-%20ESPless%20patch) | [Immersive Pickup Sound - Remastered](https://www.nexusmods.com/newvegas/mods/61815). Disable the separate [TTW patch](https://www.nexusmods.com/newvegas/mods/89062). | `ImmersivePickupSoundsRemastered.esp` | JohnnyGuitar NVSE |
+| [Animated Terminal Screen Savers TTW - ESPless patch](mods/espless-patches/Animated%20Terminal%20Screen%20Savers%20TTW%20-%20ESPless%20patch) | [Animated Terminal Screen Savers TTW](https://www.nexusmods.com/newvegas/mods/66536) | `AnimatedTerminalScreenSavers.esp` | TTW, JohnnyGuitar NVSE |
+| [Kyu's Ballistics Fixed - TTW - ESPless patch](mods/espless-patches/Kyu%27s%20Ballistics%20Fixed%20-%20TTW%20-%20ESPless%20patch) | [Kyu's Ballistics Fixed - TTW](https://www.nexusmods.com/newvegas/mods/84939) | `Kyu_Ballistics_TTW.esp` | TTW, JohnnyGuitar NVSE |
+| [Bullet Trails - ESPless patch](mods/espless-patches/Bullet%20Trails%20-%20ESPless%20patch) | [Bullet Trails](https://www.nexusmods.com/newvegas/mods/75122). Let the patch overwrite its script. | `BulletTrails.esp` | JohnnyGuitar NVSE, lStewieAl's Tweaks 7.55 or later |
+| [Rangers Don't Share Gloves - Type 4 - ESPless patch](mods/espless-patches/Rangers%20Don%27t%20Share%20Gloves%20-%20Type%204%20-%20ESPless%20patch) | [Rangers Don't Share Gloves](https://www.nexusmods.com/newvegas/mods/94437) | `Rangers Don't Share Gloves.esp` | JohnnyGuitar NVSE |
+| [P6 - Rad Suits - ESPless patch](mods/espless-patches/P6%20-%20Rad%20Suits%20-%20ESPless%20patch) | [P6 - Rad Suits](https://www.nexusmods.com/newvegas/mods/94212). Let the patch overwrite its script. | `P6 - Rad Suits.esp` | JohnnyGuitar NVSE |
+| [AWO - LMG - ESPless patch](mods/espless-patches/AWO%20-%20LMG%20-%20ESPless%20patch) | [AWO - LMG](https://www.nexusmods.com/newvegas/mods/91820) | `AWO LMG - 3rdPerson Sound.esp` | JohnnyGuitar NVSE |
+| [Unique Think Tank Members - ESPless patch](mods/espless-patches/Unique%20Think%20Tank%20Members%20-%20ESPless%20patch) | [Unique Think Tank Members](https://www.nexusmods.com/newvegas/mods/70891) | `UniqueThinkTank.esp` | Old World Blues, JohnnyGuitar NVSE |
+| [Vault 34 Ghouls have Vault Suits - ESPless patch](mods/espless-patches/Vault%2034%20Ghouls%20have%20Vault%20Suits%20-%20ESPless%20patch) | [Vault 34 Ghouls have Vault Suits](https://www.nexusmods.com/newvegas/mods/75201) | `Vault34GhoulVaultSuits.esp` | JohnnyGuitar NVSE |
+
+### ESP-based fixes
+
+Use `mods/esp-fixes/` for fixes that require an ESP. Keep each fix's ESP enabled and follow its install notes for dependencies and load order.
 
 ## Credits
 
