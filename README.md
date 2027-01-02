@@ -1,8 +1,8 @@
 # Noklef's New Vegas Fixup Emporium
 
-Personal fixes and conversions for Fallout New Vegas and Tale of Two Wastelands. The ESPless conversions use JIP LN NVSE scripts to free plugin slots. ESP-based fixes keep a game plugin.
+My personal fixes for FNV / TTW. I started turning small `.esp` plugins into JIP LN NVSE scripts because I wanted the mods without burning plugin slots on stuff a runtime script could do. A few fixes still make sense as ESPs, so those go here too.
 
-Install each mod from its own folder in MO2. Original mod authors are welcome to use these fixes.
+I'm keeping these here on GitHub. If any of the original mod authors want to use them, they're more than welcome to!
 
 ## Mod categories
 
@@ -37,8 +37,10 @@ Mods in [mods/espless-patches](mods/espless-patches) replace the original ESP. K
 
 ### ESP-based fixes
 
-Use `mods/esp-fixes/` for fixes that require an ESP. Keep each fix's ESP enabled and follow its install notes for dependencies and load order.
+These fixes still need their ESP enabled.
+
+- [Death Throes - Fixed](mods/esp-fixes/Death%20Throes%20-%20Fixed%20-%20patch/README.md)
 
 ## Credits
 
-The original mods belong to their authors. The tables link to each mod's page.
+The original mods belong to their authors.
